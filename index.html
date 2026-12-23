@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shanice Hall | ShanOps — Software Engineering & Systems</title>
+  <meta name="description" content="Portfolio of Shanice Hall (ShanOps) — Software Engineering, Systems Architecture, Data & Operations." />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #161920;
+      --border: #262b36;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --green: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.25rem;
+    }
+
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--green);
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      background-color: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .brand {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.95rem;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .credentials {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 0;
+      margin-bottom: 1.75rem;
+      display: grid;
+      gap: 0.65rem;
+    }
+
+    .cred-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-size: 0.92rem;
+    }
+
+    .cred-title {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .cred-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.65rem 1.15rem;
+      border-radius: 8px;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    .btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--muted);
+      transform: translateY(-1px);
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 1.75rem 1.35rem; }
+      h1 { font-size: 1.75rem; }
+      .cred-item { flex-direction: column; gap: 0.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="status-badge">
+      <span class="dot"></span>
+      <span>SYSTEM STATUS: BUILDING PORTFOLIO</span>
+    </div>
+
+    <div class="brand">shanops.dev</div>
+    <h1>Shanice Hall</h1>
+    <p class="tagline">
+      Software Engineer focused on building reliable systems, clean workflows, and data-driven applications. Full engineering log launching soon.
+    </p>
+
+    <div class="credentials">
+      <div class="cred-item">
+        <span class="cred-title">MSc Computer-Based Management Information Systems</span>
+        <span class="cred-tag">IN PROGRESS</span>
+      </div>
+      <div class="cred-item">
+        <span class="cred-title">BSc Operations Management</span>
+        <span class="cred-tag">COMPLETED</span>
+      </div>
+      <div class="cred-item">
+        <span class="cred-title">Associate Degree in ICT</span>
+        <span class="cred-tag">COMPLETED</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        GitHub (@shanops)
+      </a>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        View Shan-Log Repo
+      </a>
+    </div>
+
+    <footer>
+      // shanops.dev — engineered by Shanice Hall
+    </footer>
+  </main>
+</body>
+</html>
